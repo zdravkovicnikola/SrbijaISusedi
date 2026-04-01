@@ -1,0 +1,125 @@
+﻿body {
+    margin: 0;
+    padding: 0;
+    background-color: #fff9b0; /* Svetlo žuta pozadina */
+    font-family: Arial, sans-serif;
+}
+.hero {
+    text-align: center;
+    padding-top: 30px;
+    min-height: 20vh;
+}
+
+.title {
+    font-size: 2rem;
+    color: #336633;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 80px;
+    background: #a1c4a1
+}
+
+.nav-btn {
+    padding: 8px 50px;
+    text-decoration: none;
+    background: #a1c4a1;
+    color: #336633;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+    .nav-btn:hover {
+        background: #ffe066;
+        transform: translateY(-2px);
+    }
+
+    .nav-btn.active {
+        background: #336633;
+        color: #fff9b0;
+    }
+
+.main-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-top: 20px;
+}
+
+.naslov-iznad {
+    text-align: center;
+    color: #336633;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.glavni-okvir {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.vertikalni-tekst {
+    font-size: 40px;
+    color: #336633;
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+    font-weight: bold;
+    opacity: 0.6;
+    margin: 0;
+}
+
+#pozadina {
+    position: relative;
+    width: 70vw; /* Kontroliši veličinu karte ovde */
+    height: auto;
+}
+
+.karta {
+    width: 100%;
+    height: auto;
+    display: block;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Malo senke da izgleda lepše */
+}
+
+/* Zastavice i dalje rade na isti način */
+.blok {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.zastavica {
+    width: 60px;
+    height: 40px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+    .zastavica:hover {
+        transform: scale(1.1);
+    }
+
+.blok p {
+    color: #336633;
+    margin-top: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+    background: rgba(255, 249, 176, 0.7);
+    padding: 2px 5px;
+}
+
+footer {
+    position: relative;
+    text-align: center;
+    padding: 10px;
+    background-color: #336633;
+    color: #fff9b0;
+}

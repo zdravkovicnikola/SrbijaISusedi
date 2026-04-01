@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - My ASP.NET Application</title>
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+    <link href="~/Content/style.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="hero">
+        <h1 class="title">ОСНОВНА ШКОЛА "СОЊА МАРИНКОВИЋ"</h1>
+        <div class="navbar">
+            <a class="nav-btn active" href="/">Почетна</a>
+            <a class="nav-btn" href="/Home/About">О аутору</a>
+            <a class="nav-btn" href="/Home/Help">Упутство</a>
+        </div>
+    </div>
+    <div class="container body-content">
+        @RenderBody()
+        <hr />
+        <footer class="text-center mt-5 mb-3">
+            Copyright &copy; Основна школа "Соња Маринковић"
+        </footer>
+    </div>
+
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/bootstrap")
+    @RenderSection("scripts", required: false)
+    <script src="~/Scripts/zemlje.js"></script>
+</body>
+</html>

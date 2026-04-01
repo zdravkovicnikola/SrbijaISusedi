@@ -1,0 +1,21 @@
+﻿<h3 class="naslov-iznad">Србија и њени суседи</h3>
+
+<div class="glavni-okvir">
+    <h1 class="vertikalni-tekst">Географија</h1>
+
+    <div id="pozadina">
+        <img src="~/Content/slike/srbija.jpg" class="karta">
+
+        @foreach (var z in Model)
+        {
+            <div class="blok" style="top:@z.Top; left:@z.Left;">
+                <img src="~/Content/slike/@z.Slika"
+                     class="zastavica"
+                     onmouseover="pustiHimnu('@Url.Content("~/Content/himne/" + z.Himna)')"
+                     onmouseout="ugasiHimnu()">
+                <br/>
+                <p onclick="opisZemlje('@z.Naziv')">@z.Naziv</p>
+            </div>
+        }
+    </div>
+</div>
